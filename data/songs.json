@@ -717,13 +717,6 @@
       "star": false
     },
     {
-      "id": "s_102",
-      "title": "遇见",
-      "category": "甜甜的",
-      "note": "",
-      "star": false
-    },
-    {
       "id": "s_103",
       "title": "世界上的另一个我",
       "category": "甜甜的",
@@ -876,13 +869,6 @@
       "category": "青春痛文学",
       "note": "",
       "star": true
-    },
-    {
-      "id": "s_125",
-      "title": "虚拟虹之间",
-      "category": "青春痛文学",
-      "note": "",
-      "star": false
     },
     {
       "id": "s_126",
@@ -1195,13 +1181,6 @@
     {
       "id": "s_170",
       "title": "达尔文",
-      "category": "青春痛文学",
-      "note": "",
-      "star": false
-    },
-    {
-      "id": "s_171",
-      "title": "红玫瑰",
       "category": "青春痛文学",
       "note": "",
       "star": false
@@ -1770,6 +1749,34 @@
       "id": "s_1798012343845_5p3i",
       "title": "没有如果",
       "category": "甜甜的",
+      "note": "",
+      "star": false
+    },
+    {
+      "id": "s_1798196132761_grw9",
+      "title": "旅行的意义",
+      "category": "青春痛文学",
+      "note": "",
+      "star": false
+    },
+    {
+      "id": "s_1798196179585_5zur",
+      "title": "after17",
+      "category": "青春痛文学",
+      "note": "",
+      "star": false
+    },
+    {
+      "id": "s_1798196511934_jxmf",
+      "title": "虚拟",
+      "category": "青春痛文学",
+      "note": "",
+      "star": false
+    },
+    {
+      "id": "s_1798196520893_oih8",
+      "title": "虹之间",
+      "category": "青春痛文学",
       "note": "",
       "star": false
     }
